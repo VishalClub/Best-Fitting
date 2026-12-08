@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Best Fitting – Ladies &amp; Gents Tailor, South Bopal, Ahmedabad</title>
+<meta name="claude:search" content="Website for Best Fitting, a ladies and gents tailoring shop run by Hasmukhbhai Vadher in South Bopal, Ahmedabad. Visitors see a hero with directions to the shop, lists of ladies wear and gents wear, an about and a contact page, and a WhatsApp button. Looks like a small local tailor or boutique site with a measuring-tape motif.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Noto+Sans+Gujarati:wght@400;600&family=Hind:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#F2F6F4; --card:#FFFFFF; --ink:#0E2F2B; --muted:#4B6360; --line:#CFDCD8;
+  --brand:#0E4D45; --brand-ink:#FFFFFF; --gold:#F2A900; --rose:#B3265F; --blue:#27468F; --wa:#1FAF54;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+:root:not([data-theme="light"]){color-scheme:light dark}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0B1C1A; --card:#12302C; --ink:#E9F3F0; --muted:#9DB8B3; --line:#24463F; --brand:#F2A900; --brand-ink:#0B1C1A; --rose:#F08AB0; --blue:#9DB4F0}
+}
+:root[data-theme="dark"]{color-scheme:dark; --bg:#0B1C1A; --card:#12302C; --ink:#E9F3F0; --muted:#9DB8B3; --line:#24463F; --brand:#F2A900; --brand-ink:#0B1C1A; --rose:#F08AB0; --blue:#9DB4F0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Hind",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Hind",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.gu{font-family:"Noto Sans Gujarati","Hind",sans-serif}
+
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px;max-width:1040px;margin:0 auto}
+.logo{font:800 22px "Bricolage Grotesque",sans-serif;text-decoration:none}
+nav{display:flex;gap:4px;overflow-x:auto}
+nav a{padding:8px 12px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap;color:var(--muted)}
+nav a[aria-current="page"]{background:var(--brand);color:var(--brand-ink)}
+
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:12px;font:700 17px "Hind",sans-serif;text-decoration:none;border:2px solid var(--brand);cursor:pointer}
+.btn.primary{background:var(--gold);border-color:var(--gold);color:#1A1400}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+
+/* hero with tape-measure edge */
+.hero{background:var(--brand);color:var(--brand-ink);position:relative;padding:64px 0 88px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero{background:#12302C;color:#E9F3F0}}
+.hero h1{font-size:clamp(44px,9vw,92px);font-weight:800;letter-spacing:-.02em}
+.hero .gu{font-size:clamp(22px,4vw,34px);font-weight:600;margin:8px 0 0;opacity:.9}
+.hero p.lead{max-width:34em;font-size:19px;margin:18px 0 28px}
+.hero .owner{margin-top:28px;font-size:15px;opacity:.85}
+.hero{isolation:isolate;overflow:hidden}
+.bgpat{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.tape{position:absolute;left:0;right:0;bottom:0;height:34px;background:var(--gold);
+  background-image:repeating-linear-gradient(90deg,#1A1400 0 2px,transparent 2px 12px),repeating-linear-gradient(90deg,#1A1400 0 2px,transparent 2px 60px);
+  background-size:12px 12px,60px 22px;background-repeat:repeat-x;background-position:0 100%,0 100%}
+.hero .btn.ghost{color:inherit;border-color:currentColor}
+
+section.block{padding:56px 0}
+section.block h2{font-size:clamp(30px,5vw,44px);margin-bottom:8px}
+.sub{color:var(--muted);margin:0 0 24px}
+.tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.tags li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;font-weight:500}
+.ladies .tags li{border-left:6px solid var(--rose)}
+.gents .tags li{border-left:6px solid var(--blue)}
+.more{display:inline-block;margin-top:20px;font-weight:700}
+
+.list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.list li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;font:700 20px "Bricolage Grotesque",sans-serif}
+.page-head{padding:48px 0 12px}
+.page-head h1{font-size:clamp(36px,7vw,60px)}
+.note{margin-top:28px;padding:16px 20px;border-radius:12px;background:var(--card);border:1px dashed var(--line);color:var(--muted)}
+
+.cta{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:32px;margin:8px 0 56px}
+.cta h2{font-size:clamp(26px,4vw,36px);margin-bottom:8px}
+.facts{display:grid;gap:14px;margin:20px 0 0;padding:0;list-style:none}
+.facts b{display:block;font-family:"Bricolage Grotesque",sans-serif}
+footer{border-top:1px solid var(--line);padding:24px 0 96px;color:var(--muted);font-size:15px}
+
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;width:62px;height:62px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.wa svg{width:34px;height:34px;fill:#fff}
+.tags li,.list li{padding:0;transition:transform .15s,border-color .15s}
+.tags li a,.list li a{display:flex;align-items:center;gap:12px;text-decoration:none;padding:12px 18px}
+.list li a{padding:18px 20px}
+.tags li:hover,.list li:hover{transform:translateY(-3px);border-color:var(--gold)}
+.tags li:active,.list li:active{transform:scale(.97)}
+.ic{width:28px;height:28px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ladies .ic,#page-ladies .ic{color:var(--rose)}
+.gents .ic,#page-gents .ic{color:var(--blue)}
+.deco{position:relative;width:120px;margin-bottom:12px;color:var(--gold)}
+.deco svg{display:block;width:100%;height:auto;overflow:visible}
+.deco .sc{transform-origin:70px 150px;transition:transform .3s}
+.deco:hover .sc{transform:rotate(-8deg)}
+@media (min-width:761px){.deco{position:absolute;right:max(20px,calc(50% - 500px));top:50%;transform:translateY(-55%);width:min(30vw,300px);margin:0}}
+@media (prefers-reduced-motion:no-preference){.deco .thread{stroke-dasharray:6 8;animation:dash 1.2s linear infinite}@keyframes dash{to{stroke-dashoffset:-28}}}
+[data-view]{display:none}
+[data-view].on{display:block}
+@media (prefers-reduced-motion:no-preference){.hero h1{animation:rise .6s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(14px)}}}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="logo" href="#home">Best Fitting</a>
+    <nav aria-label="Main">
+      <a href="#home" data-nav="home">Home</a>
+      <a href="#ladies-wear" data-nav="ladies-wear">Ladies wear</a>
+      <a href="#gents-wear" data-nav="gents-wear">Gents wear</a>
+      <a href="#about" data-nav="about">About</a>
+      <a href="#contact" data-nav="contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- HOME -->
+<div data-view="home">
+  <div class="hero">
+    <svg class="bgpat" aria-hidden="true"><defs><pattern id="tp" width="200" height="200" patternUnits="userSpaceOnUse"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".16"><circle cx="22" cy="30" r="7"/><circle cx="22" cy="54" r="7"/><path d="M28 35 56 58M28 49 56 26"/><circle cx="130" cy="32" r="15"/><circle cx="125" cy="27" r="1.5"/><circle cx="135" cy="27" r="1.5"/><circle cx="125" cy="37" r="1.5"/><circle cx="135" cy="37" r="1.5"/><path d="M20 130 70 108M20 130q-12 28 18 34"/><rect x="115" y="120" width="64" height="18" rx="2"/><path d="M126 120v7M138 120v10M150 120v7M162 120v10"/><path d="M85 170l-8 8 8 8M95 170l8 8-8 8" transform="translate(40 -10)"/></g></pattern></defs><rect width="100%" height="100%" fill="url(#tp)"/></svg>
+    <div class="wrap">
+      <div class="deco" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><g class="sc"><circle cx="50" cy="150" r="16"/><circle cx="90" cy="170" r="16"/><path d="M58 140 160 64M84 154 150 40"/></g><path class="thread" d="M15 40C55 5 85 85 125 35"/><path d="M175 15 125 110"/><ellipse cx="175" cy="20" rx="2" ry="6" transform="rotate(25 175 20)"/><circle cx="165" cy="150" r="22"/><circle cx="165" cy="150" r="8"/><path d="M143 160H122"/></svg></div>
+      <h1>Best Fitting</h1>
+      <p class="gu">બેસ્ટ ફીટીંગ · લેડીઝ &amp; જેન્ટ્સ સ્પેશિયાલિસ્ટ</p>
+      <p class="lead">Ladies and gents tailoring that fits you right. Visit our shop in South Bopal, Ahmedabad.</p>
+      <div class="row">
+        <a class="btn primary" href="https://www.google.com/maps/search/?api=1&amp;query=J-304+Sun+City+Sector+5+South+Bopal+Ahmedabad" target="_blank" rel="noopener">Get directions to the shop</a>
+        <a class="btn ghost" href="tel:+919825086050">Call +91 98250 86050</a>
+      </div>
+      <p class="owner">Owner: Hasmukhbhai Vadher</p>
+    </div>
+    <div class="tape" aria-hidden="true"></div>
+  </div>
+
+  <section class="block ladies"><div class="wrap">
+    <h2>Ladies wear</h2>
+    <p class="sub">What we stitch for women.</p>
+    <ul class="tags" id="home-ladies"></ul>
+    <a class="more" href="#ladies-wear">See the full ladies wear list</a>
+  </div></section>
+
+  <section class="block gents"><div class="wrap">
+    <h2>Gents wear</h2>
+    <p class="sub">What we stitch for men.</p>
+    <ul class="tags" id="home-gents"></ul>
+    <a class="more" href="#gents-wear">See the full gents wear list</a>
+  </div></section>
+
+  <div class="wrap"><div class="cta">
+    <h2>Come and visit our shop</h2>
+    <p class="sub">J-304, Sun City Sector 5, South Bopal, Ahmedabad</p>
+    <a class="btn primary" href="https://www.google.com/maps/search/?api=1&amp;query=J-304+Sun+City+Sector+5+South+Bopal+Ahmedabad" target="_blank" rel="noopener">Open in Google Maps</a>
+  </div></div>
+</div>
+
+<!-- LADIES -->
+<div data-view="ladies-wear"><div class="wrap">
+  <div class="page-head"><h1>Ladies wear</h1><p class="sub">Everything we stitch for ladies.</p></div>
+  <ul class="list" id="page-ladies"></ul>
+  <p class="note">For rates, call or WhatsApp us. We will tell you the price for your design.</p>
+</div></div>
+
+<!-- GENTS -->
+<div data-view="gents-wear"><div class="wrap">
+  <div class="page-head"><h1>Gents wear</h1><p class="sub">Everything we stitch for gents.</p></div>
+  <ul class="list" id="page-gents"></ul>
+  <p class="note">For rates, call or WhatsApp us. We will tell you the price for your design.</p>
+</div></div>
+
+<!-- ABOUT -->
+<div data-view="about"><div class="wrap">
+  <div class="page-head"><h1>About us</h1></div>
+  <section class="block" style="padding-top:12px">
+    <p style="max-width:36em">Best Fitting is a tailoring shop in South Bopal, Ahmedabad, run by Hasmukhbhai Vadher. We are ladies and gents specialists: we take your measurements, cut carefully and stitch each piece so it sits right on you.</p>
+    <p style="max-width:36em">Bring your cloth and your design, or tell us what you want. We also do alterations on clothes you already have.</p>
+    <p class="gu" style="max-width:36em">બેસ્ટ ફીટીંગ – લેડીઝ &amp; જેન્ટ્સ સ્પેશિયાલિસ્ટ</p>
+  </section>
+</div></div>
+
+<!-- CONTACT -->
+<div data-view="contact"><div class="wrap">
+  <div class="page-head"><h1>Contact us</h1></div>
+  <ul class="facts">
+    <li><b>Owner</b>Hasmukhbhai Vadher (<span class="gu">હસમુખભાઈ વાઢેર</span>)</li>
+    <li><b>Phone</b><a href="tel:+919825086050">+91 98250 86050</a></li>
+    <li><b>Address</b>J-304, Sun City Sector 5, South Bopal, Ahmedabad</li>
+  </ul>
+  <div class="row" style="margin:24px 0 56px">
+    <a class="btn primary" href="https://www.google.com/maps/search/?api=1&amp;query=J-304+Sun+City+Sector+5+South+Bopal+Ahmedabad" target="_blank" rel="noopener">Get directions</a>
+    <a class="btn ghost" href="tel:+919825086050">Call now</a>
+    <a class="btn ghost" href="https://wa.me/919825086050?text=Hello%2C%20I%20have%20visited%20your%20site%20and%20am%20reaching%20out%20to%20you." target="_blank" rel="noopener">Message on WhatsApp</a>
+  </div>
+</div></div>
+</main>
+
+<footer><div class="wrap">© Best Fitting · Hasmukhbhai Vadher · South Bopal, Ahmedabad</div></footer>
+
+<a class="wa" href="https://wa.me/919825086050?text=Hello%2C%20I%20have%20visited%20your%20site%20and%20am%20reaching%20out%20to%20you." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.5c0 2.4.7 4.700 1.900 6.600L3 29l7.100-1.800a13 13 0 0 0 5.900 1.400c7 0 12.700-5.600 12.700-12.500S23 3 16 3zm0 22.900c-1.900 0-3.700-.5-5.300-1.500l-.4-.2-4.200 1.100 1.100-4-.3-.4a10.200 10.200 0 0 1-1.600-5.400C5.300 9.900 10.100 5.300 16 5.300s10.700 4.600 10.700 10.200S21.900 25.900 16 25.900zm5.900-7.600c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.700 8.700 0 0 1-4.300-3.700c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400s-1 1-1 2.400 1 2.800 1.200 3c.1.200 2.100 3.200 5.100 4.400 1.900.8 2.600.8 3.600.7.600-.1 1.900-.8 2.200-1.500s.3-1.400.2-1.500-.3-.2-.6-.4z"/></svg>
+</a>
+
+<script>
+var LADIES=["Blouse","Salwar suit","Kurti","Punjabi dress","Full dress","Anarkali dress","Chaniya choli","Lehenga choli","Gown","Palazzo & pant","Petticoat","Dress alteration","Fitting & repair"];
+var GENTS=["Single shirt","Single pant","Short pant","Pant & shirt jodi","Fitting"];
+var IC={cut:'<circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 8 20 19M8.5 16 20 5"/>',shorts:'<path d="M6 4h12l2 12h-6l-2-6-2 6H4z"/>',pant:'<path d="M7 3h10l1 18h-5l-1-10-1 10H6z"/>',shirt:'<path d="M8 3 2 7l3 4 3-2v12h8V9l3 2 3-4-6-4-2 2h-4z"/>',blouse:'<path d="M8 3 3 7l2 3 3-1v11h8V9l3 1 2-3-5-4c-1.500 2-6.500 2-8 0z"/>',kurti:'<path d="M8 3h8l2 4-2 2v12H8V9L6 7z"/>',dress:'<path d="M9 3h6l1 6-2 2 5 10H5l5-10-2-2z"/>',choli:'<path d="M9 3h6l1 4H8zM8 7l-3 14h14L16 7"/>'};
+function icon(n){var s=n.toLowerCase(),p;if(/repair|fitting/.test(s))p=IC.cut;else if(/jodi|shirt/.test(s))p=IC.shirt;else if(/short/.test(s))p=IC.shorts;else if(/pant/.test(s))p=IC.pant;else if(/blouse/.test(s))p=IC.blouse;else if(/kurti/.test(s))p=IC.kurti;else if(/chaniya|choli/.test(s))p=IC.choli;else p=IC.dress;return '<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">'+p+'</svg>';}
+function fill(id,items,n){var el=document.getElementById(id);el.innerHTML="";items.slice(0,n||items.length).forEach(function(t){var li=document.createElement("li");var a=document.createElement("a");a.href="https://wa.me/919825086050?text="+encodeURIComponent("Hello, I am interested in: "+t);a.target="_blank";a.rel="noopener";a.title="Ask about "+t+" on WhatsApp";a.innerHTML=icon(t)+"<span></span>";a.lastChild.textContent=t;li.appendChild(a);el.appendChild(li);});}
+fill("home-ladies",LADIES,8);fill("home-gents",GENTS,8);fill("page-ladies",LADIES);fill("page-gents",GENTS);
+var VIEWS=["home","ladies-wear","gents-wear","about","contact"];
+function route(){
+  var h=(location.hash||"").slice(1);if(VIEWS.indexOf(h)<0)h="home";
+  document.querySelectorAll("[data-view]").forEach(function(v){v.classList.toggle("on",v.getAttribute("data-view")===h);});
+  document.querySelectorAll("[data-nav]").forEach(function(a){if(a.getAttribute("data-nav")===h)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
